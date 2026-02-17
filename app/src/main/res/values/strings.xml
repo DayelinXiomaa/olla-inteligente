@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Olla Inteligente</string>
+    <string name="ollas_comunes">Ollas Comunes</string>
+    <string name="recetas">Recetas</string>
+    <string name="planificacion">Planificación</string>
+    <string name="tips">Tips Educativos</string>
+    <string name="agregar">Agregar</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+</resources>
